@@ -251,6 +251,7 @@ LED8 ← LED7 ← LED6 ← LED5
 ```
 
 The sequence repeats continuously.
+<img width="1600" height="768" alt="WhatsApp Image 2026-12-02 at 10 13 36 AM" src="https://github.com/user-attachments/assets/2d76e895-78ee-43ab-a859-0492eed30bcf" />
 
 ---
 
